@@ -1,0 +1,39 @@
+1
+00:00:03,207 --> 00:00:06,643
+At first light across the winter market, eighteen calibrated
+
+2
+00:00:06,643 --> 00:00:09,907
+windsocks show each structure against its own gust limit.
+
+3
+00:00:10,834 --> 00:00:14,947
+Switch to Overturning FS to spot stalls whose open face
+
+4
+00:00:14,947 --> 00:00:19,284
+into the wind drops their ballast safety factor below 1.5.
+
+5
+00:00:20,090 --> 00:00:24,318
+The Today panel ranks structures hitting their limit, highlighting
+
+6
+00:00:24,318 --> 00:00:27,200
+the inflatable and wheel closed on mean wind.
+
+7
+00:00:28,004 --> 00:00:31,082
+Toggle between Event director and Site manager
+
+8
+00:00:31,082 --> 00:00:34,494
+to separate rigging checks from override approvals.
+
+9
+00:00:35,300 --> 00:00:39,394
+In Strike call, attempting to override an inflatable close
+
+10
+00:00:39,394 --> 00:00:42,570
+limit is refused outright by the domain rule.
